@@ -38,6 +38,9 @@ ln /home/atanaka/homework/homework1 /home/alee/homework/homework1
 # Creation Of Symbolic Links
 ln -s /home/atanaka/homework/homework1 /home/rpatel/homework/homework1
 
+cat /home/atanaka/homework/homework1 |
+cat /home/alee/homework/homework1 |
+cat /home/rpatel/homework/homework1 |
 echo "My Answers" > /home/atanaka/homework/homework1
 
 
