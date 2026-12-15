@@ -20,10 +20,12 @@ fi
 
 if [[ "$ARCHIVE" == *.gz ]]; then
     # TODO: DECOMPRESS $ARCHIVE USING GZIP
-
+    echo "decompressing $ARCHIVE with GZIP"
+    gunzip $FILE
 elif [[ "$ARCHIVE" == *.xz ]]; then
     # TODO: DECOMPRESS $ARCHIVE USING XZ
-
+    echo "decompressing $ARCHIVE using XZ"
+    unxz
 elif [[ "$ARCHIVE" == *.bz2 ]]; then
     # TODO: DECOMPRESS $ARCHIVE USING BZIP2
 
