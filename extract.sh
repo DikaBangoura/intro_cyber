@@ -43,5 +43,5 @@ else
 fi
 
 # TODO: COMPUTE THE MD5SUM HASH OF $FILE AND COMPARE IT TO HASH
-echo "checking md5 hash of $FILE
-$FILE > $HASH
+echo "checking md5 hash of $FILE"
+md5sum -c $HASH
